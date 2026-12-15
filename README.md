@@ -1,4 +1,4 @@
-# Health-Relevant Light Monitoring Data
+# Multi-channel Spectral Sensors Measurement Data
 
 ## Overview
 
